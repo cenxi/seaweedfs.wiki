@@ -10,4 +10,12 @@
 * master服务所在节点添加label-->sw-backend:true
 * volume服务所在节点添加label-->sw-volume:true
 * volume1服务所在节点添加label-->sw-volume1:true
+# 初始化mysql
+当mysql服务启动后，运行[sw_database.sql](https://github.com/cenxi/seaweedfs/blob/master/k8s/sql/sw_database.sql)脚本，初始化数据
+# 启动服务
+创建命名空间weed<br>
+进入到seaweedfs目录，执行如下命令
+```bash
+helm install seaweed-test . --namespace=weed
+```
 
