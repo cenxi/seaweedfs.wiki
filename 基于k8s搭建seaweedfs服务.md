@@ -16,6 +16,6 @@
 创建命名空间weed<br>
 进入到seaweedfs目录，执行如下命令
 ```bash
-helm install seaweed-test . --namespace=weed
+helm install seaweed . --namespace=weed
 ```
 
